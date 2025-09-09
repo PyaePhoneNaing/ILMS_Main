@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Cache</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background-color: #c82333;
+        }
+        .success {
+            color: #28a745;
+            font-weight: bold;
+        }
+        .info {
+            background-color: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 Clear Application Cache</h1>
+        
+        <div class="info">
+            <strong>What this does:</strong><br>
+            • Clears all cached lane data from localStorage<br>
+            • Removes hardcoded sample lanes<br>
+            • Forces the application to fetch fresh data from your server<br>
+            • Ensures you start with a clean slate
+        </div>
+
+        <h3>Current Cache Status:</h3>
+        <div id="cacheStatus">Loading...</div>
+
+        <br>
+        <button onclick="clearCache()">🗑️ Clear All Cache</button>
+        <button onclick="clearLanesOnly()">🚗 Clear Lanes Only</button>
+        <button onclick="checkCache()">🔄 Refresh Status</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function checkCache() {
+            const lanes = localStorage.getItem('app_lanes');
+            const config = localStorage.getItem('app_server_config');
+            const token = localStorage.getItem('auth_token');
+            
+            let status = '<ul>';
+            status += `<li><strong>Lanes Data:</strong> ${lanes ? 'Found (' + lanes.length + ' chars)' : 'None'}</li>`;
+            status += `<li><strong>Server Config:</strong> ${config ? 'Found' : 'None'}</li>`;
+            status += `<li><strong>Auth Token:</strong> ${token ? 'Found' : 'None'}</li>`;
+            status += '</ul>';
+            
+            document.getElementById('cacheStatus').innerHTML = status;
+        }
+
+        function clearCache() {
+            localStorage.clear();
+            document.getElementById('result').innerHTML = '<p class="success">✅ All cache cleared successfully!</p>';
+            checkCache();
+        }
+
+        function clearLanesOnly() {
+            localStorage.removeItem('app_lanes');
+            document.getElementById('result').innerHTML = '<p class="success">✅ Lane data cleared successfully!</p>';
+            checkCache();
+        }
+
+        // Check cache on page load
+        checkCache();
+    </script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "1754543324968",
+    "name": "Repeat-Test123",
+    "laneName": "Repeat-Test123",
+    "ipAddress": "192.168.1.100",
+    "status": "active",
+    "testType": "Universal",
+    "inspectionTypes": ["Emission/Pollution"],
+    "maxQueueSize": 10,
+    "currentQueue": [
+      {
+        "id": "vehicle1",
+        "registration": "ABC123",
+        "assignedTime": "2025-01-15T10:30:00Z",
+        "status": "waiting",
+        "priority": 1
+      }
+    ],
+    "description": "Repeat inspection lane for failed tests",
+    "createdAt": "8/7/2025, 1:08:44 PM",
+    "lastUpdated": "8/7/2025, 1:08:44 PM"
+  },
+  {
+    "id": "1754543324969",
+    "name": "Test Lane B",
+    "laneName": "Test Lane B",
+    "ipAddress": "192.168.1.102",
+    "status": "maintenance",
+    "testType": "Light",
+    "inspectionTypes": ["Visual", "Emission/Pollution", "Suspension with cover", "Roller brake", "Side slip", "Speedometer/taximeter", "Headlight tester"],
+    "maxQueueSize": 15,
+    "currentQueue": [
+      {
+        "id": "vehicle2",
+        "registration": "XYZ789",
+        "assignedTime": "2025-01-15T11:15:00Z",
+        "status": "waiting",
+        "priority": 2
+      },
+      {
+        "id": "vehicle3",
+        "registration": "DEF456",
+        "assignedTime": "2025-01-15T11:30:00Z",
+        "status": "waiting",
+        "priority": 1
+      }
+    ],
+    "description": "Light vehicle testing lane",
+    "createdAt": "8/7/2025, 1:08:44 PM",
+    "lastUpdated": "8/7/2025, 1:08:44 PM"
+  },
+  {
+    "id": "1754543324970",
+    "name": "Test Lane C",
+    "laneName": "Test Lane C",
+    "ipAddress": "192.168.1.103",
+    "status": "active",
+    "testType": "Heavy",
+    "inspectionTypes": ["Visual", "Emission/Pollution", "Roller brake", "Side slip", "Headlight tester"],
+    "maxQueueSize": 20,
+    "currentQueue": [
+      {
+        "id": "vehicle4",
+        "registration": "GHI789",
+        "assignedTime": "2025-01-15T12:00:00Z",
+        "status": "waiting",
+        "priority": 1
+      }
+    ],
+    "description": "Heavy vehicle testing lane",
+    "createdAt": "8/7/2025, 1:08:44 PM",
+    "lastUpdated": "8/7/2025, 1:08:44 PM"
+  },
+  {
+    "id": "1754543324971",
+    "name": "Test Lane D",
+    "laneName": "Test Lane D",
+    "ipAddress": "192.168.1.104",
+    "status": "active",
+    "testType": "Universal",
+    "inspectionTypes": ["Visual", "Emission/Pollution", "Suspension with cover", "Roller brake", "Side slip", "Headlight tester"],
+    "maxQueueSize": 12,
+    "currentQueue": [],
+    "description": "Universal vehicle testing lane",
+    "createdAt": "8/7/2025, 1:08:44 PM",
+    "lastUpdated": "8/7/2025, 1:08:44 PM"
+  },
+  {
+    "id": "1754543324972",
+    "name": "Test Lane A",
+    "laneName": "Test Lane A",
+    "ipAddress": "192.168.1.101",
+    "status": "active",
+    "testType": "Universal",
+    "inspectionTypes": ["Emission/Pollution", "Visual"],
+    "maxQueueSize": 8,
+    "currentQueue": [],
+    "description": "Basic universal testing lane",
+    "createdAt": "8/7/2025, 1:08:44 PM",
+    "lastUpdated": "8/7/2025, 1:08:44 PM"
+  }
+]

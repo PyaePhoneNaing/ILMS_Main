@@ -1,0 +1,351 @@
+[
+  {
+    "file_name": "204200000123",
+    "raw_data": {
+      "0200": "WMA8285",
+      "0201": "201000",
+      "0202": "KMHSF11KPGU133523",
+      "0203": "20100530",
+      "0204": "ES",
+      "0205": "0",
+      "0206": "0",
+      "0207": "NORAZUAN CHE NASEN",
+      "0208": "KG CHASI",
+      "0209": "TO UBAN",
+      "0210": "17050",
+      "0211": "PASIR MAS",
+      "0212": "PL",
+      "0213": "HYUNDAI",
+      "0214": "SONATA",
+      "0215": "R5544",
+      "0216": "240211123",
+      "7000": "1"
+    },
+    "formatted_data": {
+      "Registration_Number": "WMA8285",
+      "Registration_Year": "201000",
+      "Chassis_Number": "KMHSF11KPGU133523",
+      "Registration_Date": "20100530",
+      "Country_Code": "ES",
+      "Engine_Capacity": "0",
+      "Power_Rating": "0",
+      "Owner_Name": "NORAZUAN CHE NASEN",
+      "Address_Line1": "KG CHASI",
+      "Address_Line2": "TO UBAN",
+      "Postal_Code": "17050",
+      "City": "PASIR MAS",
+      "State": "PL",
+      "Make": "HYUNDAI",
+      "Model": "SONATA",
+      "Engine_Number": "R5544",
+      "Color_Code": "240211123",
+      "Status": "1"
+    }
+  },
+  {
+    "file_name": "240300983371",
+    "raw_data": {
+      "0200": "WDK622",
+      "0202": "LH80-0063086",
+      "0203": "2011-09-30 08:45:04.663865",
+      "0207": "THE WALK TRADING SDN. BHD.",
+      "7000": "1"
+    },
+    "formatted_data": {
+      "Registration_Number": "WDK622",
+      "Chassis_Number": "LH80-0063086",
+      "Registration_Date": "2011-09-30 08:45:04.663865",
+      "Owner_Name": "THE WALK TRADING SDN. BHD.",
+      "Status": "1"
+    }
+  },
+  {
+    "file_name": "240300983394",
+    "raw_data": {
+      "0200": "WRE8422",
+      "0202": "JHFAF04H906000925",
+      "0203": "2011-09-30 08:45:05.212217",
+      "0207": "KIAN WAI TRADING",
+      "7000": "1"
+    },
+    "formatted_data": {
+      "Registration_Number": "WRE8422",
+      "Chassis_Number": "JHFAF04H906000925",
+      "Registration_Date": "2011-09-30 08:45:05.212217",
+      "Owner_Name": "KIAN WAI TRADING",
+      "Status": "1"
+    }
+  },
+  {
+    "file_name": "240300983461",
+    "raw_data": {
+      "0200": "PDS5187",
+      "0202": "P15V-JLNRM-00145",
+      "0203": "2011-09-30 08:45:05.770772",
+      "0207": "BW CIRCLE CENTRE",
+      "7000": "1"
+    },
+    "formatted_data": {
+      "Registration_Number": "PDS5187",
+      "Chassis_Number": "P15V-JLNRM-00145",
+      "Registration_Date": "2011-09-30 08:45:05.770772",
+      "Owner_Name": "BW CIRCLE CENTRE",
+      "Status": "1"
+    }
+  },
+  {
+    "file_name": "240300983555",
+    "raw_data": {
+      "0200": "WUJ9968",
+      "0202": "JHFAF04H506002994",
+      "0203": "2011-09-30 09:49:29.504697",
+      "0207": "BB SUCCESS SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "WUJ9968",
+      "Chassis_Number": "JHFAF04H506002994",
+      "Registration_Date": "2011-09-30 09:49:29.504697",
+      "Owner_Name": "BB SUCCESS SDN BHD"
+    }
+  },
+  {
+    "file_name": "240300983558",
+    "raw_data": {
+      "0200": "WRF2067",
+      "0202": "V58B72386",
+      "0203": "2011-09-30 09:49:29.913597",
+      "0207": "POLO LENOVA SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "WRF2067",
+      "Chassis_Number": "V58B72386",
+      "Registration_Date": "2011-09-30 09:49:29.913597",
+      "Owner_Name": "POLO LENOVA SDN BHD"
+    }
+  },
+  {
+    "file_name": "240300983566",
+    "raw_data": {
+      "0200": "BFW8976",
+      "0202": "V58B52765",
+      "0203": "2011-09-30 09:49:30.431355",
+      "0207": "PERODUA SALES SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "BFW8976",
+      "Chassis_Number": "V58B52765",
+      "Registration_Date": "2011-09-30 09:49:30.431355",
+      "Owner_Name": "PERODUA SALES SDN BHD"
+    }
+  },
+  {
+    "file_name": "240300983764",
+    "raw_data": {
+      "0200": "WDU3043",
+      "0202": "LO49GT-02131",
+      "0203": "2011-09-30 15:31:58.38876",
+      "0207": "PELASARI AGRICULTURE SDN. BHD."
+    },
+    "formatted_data": {
+      "Registration_Number": "WDU3043",
+      "Chassis_Number": "LO49GT-02131",
+      "Registration_Date": "2011-09-30 15:31:58.38876",
+      "Owner_Name": "PELASARI AGRICULTURE SDN. BHD."
+    }
+  },
+  {
+    "file_name": "240300983898",
+    "raw_data": {
+      "0200": "WNR4204",
+      "0202": "PLMEQ1032MY000583",
+      "0203": "2011-09-30 18:57:58.898085",
+      "0207": "MAJU HARDSCAPE SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "WNR4204",
+      "Chassis_Number": "PLMEQ1032MY000583",
+      "Registration_Date": "2011-09-30 18:57:58.898085",
+      "Owner_Name": "MAJU HARDSCAPE SDN BHD"
+    }
+  },
+  {
+    "file_name": "240300983981",
+    "raw_data": {
+      "0200": "HBA614",
+      "0202": "PL1C22SNR8B228130",
+      "0203": "2011-09-30 18:57:58.672809",
+      "0207": "UPTOWNACE (M) SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "HBA614",
+      "Chassis_Number": "PL1C22SNR8B228130",
+      "Registration_Date": "2011-09-30 18:57:58.672809",
+      "Owner_Name": "UPTOWNACE (M) SDN BHD"
+    }
+  },
+  {
+    "file_name": "240301000039",
+    "raw_data": {
+      "0200": "WHT1719",
+      "0202": "PGC22-A08708",
+      "0203": "2011-10-24 09:58:23.514867",
+      "0207": "HONG YEAH COLD ROOM & REFRIGERATION ENGINEERING"
+    },
+    "formatted_data": {
+      "Registration_Number": "WHT1719",
+      "Chassis_Number": "PGC22-A08708",
+      "Registration_Date": "2011-10-24 09:58:23.514867",
+      "Owner_Name": "HONG YEAH COLD ROOM & REFRIGERATION ENGINEERING"
+    }
+  },
+  {
+    "file_name": "240301000041",
+    "raw_data": {
+      "0200": "WNM8410",
+      "0202": "V58B65704",
+      "0203": "2011-10-24 09:58:24.273447",
+      "0207": "SIN HUP LEE CONCRETE WORKS"
+    },
+    "formatted_data": {
+      "Registration_Number": "WNM8410",
+      "Chassis_Number": "V58B65704",
+      "Registration_Date": "2011-10-24 09:58:24.273447",
+      "Owner_Name": "SIN HUP LEE CONCRETE WORKS"
+    }
+  },
+  {
+    "file_name": "240301000048",
+    "raw_data": {
+      "0200": "WRR5874",
+      "0202": "JHFAF04H806001161",
+      "0203": "2011-10-24 09:58:23.884157",
+      "0207": "FRESHER EVERYDAY (S.J) SDN. BHD."
+    },
+    "formatted_data": {
+      "Registration_Number": "WRR5874",
+      "Chassis_Number": "JHFAF04H806001161",
+      "Registration_Date": "2011-10-24 09:58:23.884157",
+      "Owner_Name": "FRESHER EVERYDAY (S.J) SDN. BHD."
+    }
+  },
+  {
+    "file_name": "240301000080",
+    "raw_data": {
+      "0200": "WCE9678",
+      "0202": "KM36-9020651",
+      "0203": "2011-10-24 09:58:24.627845",
+      "0207": "CHEN THIAM YOON"
+    },
+    "formatted_data": {
+      "Registration_Number": "WCE9678",
+      "Chassis_Number": "KM36-9020651",
+      "Registration_Date": "2011-10-24 09:58:24.627845",
+      "Owner_Name": "CHEN THIAM YOON"
+    }
+  },
+  {
+    "file_name": "240301000228",
+    "raw_data": {
+      "0200": "CAL6223",
+      "0202": "AGF22-B00245",
+      "0203": "2011-10-24 09:58:25.00446",
+      "0207": "UNIPRUS ALUMINIUM SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "CAL6223",
+      "Chassis_Number": "AGF22-B00245",
+      "Registration_Date": "2011-10-24 09:58:25.00446",
+      "Owner_Name": "UNIPRUS ALUMINIUM SDN BHD"
+    }
+  },
+  {
+    "file_name": "240301000229",
+    "raw_data": {
+      "0200": "WMB6859",
+      "0202": "PGC22-A34981",
+      "0203": "2011-10-24 09:58:24.825962",
+      "0207": "HCH ELECTRIC SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "WMB6859",
+      "Chassis_Number": "PGC22-A34981",
+      "Registration_Date": "2011-10-24 09:58:24.825962",
+      "Owner_Name": "HCH ELECTRIC SDN BHD"
+    }
+  },
+  {
+    "file_name": "240301000245",
+    "raw_data": {
+      "0200": "WQR8830",
+      "0202": "PN8VPC22JTCA62348",
+      "0203": "2011-10-24 09:58:25.241601",
+      "0207": "EE ELECTRICAL ENTERPRISE"
+    },
+    "formatted_data": {
+      "Registration_Number": "WQR8830",
+      "Chassis_Number": "PN8VPC22JTCA62348",
+      "Registration_Date": "2011-10-24 09:58:25.241601",
+      "Owner_Name": "EE ELECTRICAL ENTERPRISE"
+    }
+  },
+  {
+    "file_name": "240301000261",
+    "raw_data": {
+      "0200": "WFG3577",
+      "0202": "V57A63976",
+      "0203": "2011-10-24 09:58:25.589471",
+      "0207": "FRESH & FRESH VILLAGE SDN BHD"
+    },
+    "formatted_data": {
+      "Registration_Number": "WFG3577",
+      "Chassis_Number": "V57A63976",
+      "Registration_Date": "2011-10-24 09:58:25.589471",
+      "Owner_Name": "FRESH & FRESH VILLAGE SDN BHD"
+    }
+  },
+  {
+    "file_name": "240301000263",
+    "raw_data": {
+      "0200": "WDL5310",
+      "0202": "JAANHR55EP7101462",
+      "0203": "2011-10-24 09:58:26.592853",
+      "0207": "SYARIKAT PERNIAGAAN LEE HOONG"
+    },
+    "formatted_data": {
+      "Registration_Number": "WDL5310",
+      "Chassis_Number": "JAANHR55EP7101462",
+      "Registration_Date": "2011-10-24 09:58:26.592853",
+      "Owner_Name": "SYARIKAT PERNIAGAAN LEE HOONG"
+    }
+  },
+  {
+    "file_name": "240301000292",
+    "raw_data": {
+      "0200": "WTE6483",
+      "0202": "V58B75728",
+      "0203": "2011-10-24 09:58:26.131135",
+      "0207": "RENTOKIL INITIAL (M) SDN. BHD."
+    },
+    "formatted_data": {
+      "Registration_Number": "WTE6483",
+      "Chassis_Number": "V58B75728",
+      "Registration_Date": "2011-10-24 09:58:26.131135",
+      "Owner_Name": "RENTOKIL INITIAL (M) SDN. BHD."
+    }
+  },
+  {
+    "file_name": "247200008157",
+    "raw_data": {
+      "0200": "TEST",
+      "0202": "9002-BERKALA",
+      "0203": "2011-06-27 10:51:39.645",
+      "0207": "TEST"
+    },
+    "formatted_data": {
+      "Registration_Number": "TEST",
+      "Chassis_Number": "9002-BERKALA",
+      "Registration_Date": "2011-06-27 10:51:39.645",
+      "Owner_Name": "TEST"
+    }
+  }
+]
